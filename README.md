@@ -1,6 +1,8 @@
 # @tonnode/mcp
 
 [![mcp MCP server](https://glama.ai/mcp/servers/tonnode/mcp/badges/score.svg)](https://glama.ai/mcp/servers/tonnode/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tonnode-mcp-9e3878d3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tonnode-mcp-9e3878d3)
+
 
 [Русская версия](docs/README.ru.md)
 
